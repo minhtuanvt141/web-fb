@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Continental Archivist | 35 Years of F&amp;B Mastery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#001e40",
+                        "surface-container-low": "#f6f3f2",
+                        "error": "#ba1a1a",
+                        "on-background": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#48473c",
+                        "inverse-on-surface": "#f3f0ef",
+                        "tertiary-fixed-dim": "#ddc397",
+                        "secondary-fixed-dim": "#c9c7b8",
+                        "surface-tint": "#3a5f94",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#564422",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#799dd6",
+                        "on-surface": "#1b1b1b",
+                        "background": "#fcf9f8",
+                        "primary-fixed": "#d5e3ff",
+                        "surface-bright": "#fcf9f8",
+                        "on-secondary-container": "#666559",
+                        "surface": "#fcf9f8",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#2a1c01",
+                        "secondary-fixed": "#e6e3d3",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary-fixed": "#fadfb1",
+                        "on-surface-variant": "#43474f",
+                        "on-tertiary-fixed": "#261900",
+                        "inverse-primary": "#a7c8ff",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c3c6d1",
+                        "primary-container": "#003366",
+                        "outline": "#737780",
+                        "surface-variant": "#e5e2e1",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "surface-container": "#f0eded",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "tertiary-container": "#413111",
+                        "on-primary-fixed": "#001b3c",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-fixed": "#1c1c13",
+                        "inverse-surface": "#313030",
+                        "secondary-container": "#e6e3d3",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#b0996f",
+                        "secondary": "#605f53"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #001e40 0%, #003366 100%);
+        }
+        .ghost-border {
+            border: 1px solid rgba(195, 198, 209, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 glass-nav shadow-sm">
+<div class="flex justify-between items-center px-6 md:px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="font-headline text-2xl font-bold text-primary tracking-tight">
+                The Continental Archivist
+            </div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-headline text-lg tracking-tight text-primary font-bold border-b-2 border-primary pb-1" href="#home">Home</a>
+<a class="font-headline text-lg tracking-tight text-slate-600 hover:text-primary transition-colors" href="#about">About</a>
+<a class="font-headline text-lg tracking-tight text-slate-600 hover:text-primary transition-colors" href="#services">Services</a>
+<a class="font-headline text-lg tracking-tight text-slate-600 hover:text-primary transition-colors" href="#portfolio">Portfolio</a>
+<a class="font-headline text-lg tracking-tight text-slate-600 hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<button class="hidden lg:block bg-primary text-on-primary px-8 py-3 font-medium rounded-lg hover:bg-primary-container transition-all duration-300 shadow-sm active:scale-95">
+                Consult with an Expert
+            </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 md:pt-48 md:pb-40 overflow-hidden" id="home">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 z-10">
+<div class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container font-label text-xs font-bold tracking-widest uppercase mb-6 rounded-sm">
+                    Established 1989
+                </div>
+<h1 class="font-headline text-5xl md:text-7xl text-primary leading-tight mb-8">
+                    35+ Years of <span class="italic">F&amp;B Mastery</span> in Europe
+                </h1>
+<p class="font-body text-xl text-slate-600 max-w-xl mb-10 leading-relaxed">
+                    A legacy built on precision, cultural intuition, and operational excellence across Germany and the European continent.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-primary text-on-primary px-10 py-5 text-lg font-semibold rounded-lg hover:bg-primary-container transition-all duration-300 shadow-lg flex items-center justify-center gap-3 group">
+                        Consult Now
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-container-highest px-10 py-5 text-lg font-semibold rounded-lg hover:bg-surface-container-high transition-all">
+                        View Portfolio
+                    </button>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden relative shadow-2xl">
+<img alt="F&amp;B Expert Portrait" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait of a senior male F&amp;B consultant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXYitlzJaMVAfgWiXPpqQSwG4yscKFPQL8jzCkxyiMMK5ABUIHiJcINptczkvQB6PX8ALjb7eiNO8kDygypzEeSg-f_onungqN-8KqhW4vs5LRlxtRrACJ_7xoB--fe3uhcY-1ocnI4xBxMXe3eNFK4fSaltyVHaLACSosbrdekBSgSTwo4fBr-Z5e1tumwnRnruCqUc6vSswWXgxI35sHRH4gLN9uCJSr8GAr1HPAPzDsGEhNiI8hFTkKceJJGZd6qFFv0EQ3byY"/>
+<div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-primary/90 to-transparent">
+<div class="text-white">
+<p class="font-headline text-2xl">The Archivist</p>
+<p class="font-label text-sm opacity-80 uppercase tracking-widest">Master Consultant</p>
+</div>
+</div>
+</div>
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-tertiary-fixed rounded-full flex items-center justify-center text-center p-4 border-4 border-background rotate-12 hidden lg:flex">
+<span class="font-headline text-primary font-bold leading-tight">35 Years Heritage</span>
+</div>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-1/3 h-full hero-gradient -z-10 opacity-5 hidden md:block"></div>
+</section>
+<!-- Narrative About -->
+<section class="py-24 md:py-40 bg-surface-container-low" id="about">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+<div>
+<span class="font-label text-sm font-bold text-primary tracking-[0.2em] uppercase block mb-6">Our Narrative</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary mb-12 leading-snug">
+                        A lifetime dedicated to the <span class="italic">Art of Service</span> and the Science of Scalability.
+                    </h2>
+<div class="space-y-8 font-body text-lg text-slate-700 leading-relaxed">
+<p>
+                            From the bustling Michelin-starred kitchens of Berlin to the historical grand cafes of Vienna, my journey has been one of deep immersion in European gastronomy.
+                        </p>
+<p>
+                            With three and a half decades of on-the-ground experience, I bridge the gap between traditional craftsmanship and modern operational efficiency. My approach is rooted in the "Continental" philosophy—where every detail, from provenance to plate-setting, tells a story.
+                        </p>
+</div>
+<div class="mt-16 grid grid-cols-2 gap-8">
+<div>
+<p class="font-headline text-4xl text-primary font-bold">120+</p>
+<p class="font-label text-sm text-slate-500 uppercase tracking-widest mt-2">Venues Launched</p>
+</div>
+<div>
+<p class="font-headline text-4xl text-primary font-bold">04</p>
+<p class="font-label text-sm text-slate-500 uppercase tracking-widest mt-2">European Markets</p>
+</div>
+</div>
+</div>
+<div class="relative mt-12 lg:mt-0">
+<div class="grid grid-cols-2 gap-4">
+<div class="pt-12">
+<div class="aspect-[3/4] bg-slate-200 rounded-lg overflow-hidden mb-4">
+<img alt="High-end restaurant interior" class="w-full h-full object-cover" data-alt="Interior of a luxury European restaurant with ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9A2Zhc17OFIddT_p34REQtTzBQagAUVBYVEEtQGFN4wzoHoPaJ4U1bMG4_ofWMzJcwRcvFhWm1Mch8sVYR0VVOIZbf6OGwnL2wfPaMOLeJ5htTqzz5Yl0QmmKpgIX6DlCxpM2ft1sU8JzDOwiuqmqERiqglMjCQCSEr8fK3VyKCeHeIl9c4djOJAoiTIxnvWtxRruFiZg_HeIwdURFsbc-2-TdaT1AHWDTP921K3dy98EglmWysOs5d86-3PBj0iveUVfqckaGkc"/>
+</div>
+</div>
+<div>
+<div class="aspect-[3/4] bg-slate-200 rounded-lg overflow-hidden">
+<img alt="Service detail" class="w-full h-full object-cover" data-alt="Close-up of elegant table setting and glassware" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrpevnsKxqPkU2Ib84lzO1KmZK21J0-2d2wFW2t5sHQKW3GiwQWKccIzpH9laJXyk-a79-GG11STeTq5kHvjDu6fms80x6JJO3TrJ6bCVhVCvz487rByrntrHyCZaIPIpv0PcJkv1Zf9IRMFfX51Ab8cy8TYTBhBhlgIpTtiOS6kf1tZwPm470UDB0CwTj0EztyM1-zoL7S5VdOmAa2M7rCsb8zAwRW3ZD9w8zKosxnxXI4Mepz0fodoEFvlO-v33Xipvttuw9VYM"/>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-primary p-10 text-white max-w-xs rounded-lg shadow-2xl hidden md:block">
+<span class="material-symbols-outlined text-4xl mb-4 opacity-50" data-icon="format_quote">format_quote</span>
+<p class="font-headline text-lg italic leading-relaxed">
+                            "Innovation in F&amp;B is not about changing what we eat, but how we experience the ritual of dining."
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Style) -->
+<section class="py-24 md:py-40" id="services">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+<div class="text-center max-w-3xl mx-auto mb-20">
+<span class="font-label text-sm font-bold text-primary tracking-[0.2em] uppercase block mb-4">Core Competencies</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary mb-6">Expertise Redefined</h2>
+<p class="font-body text-slate-600 text-lg">Specialized strategic interventions designed for the discerning hospitality operator.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="md:col-span-2 group relative overflow-hidden bg-surface-container-lowest p-12 rounded-lg ghost-border hover:shadow-xl transition-all duration-500">
+<div class="flex flex-col h-full">
+<span class="material-symbols-outlined text-primary text-4xl mb-8" data-icon="restaurant_menu">restaurant_menu</span>
+<h3 class="font-headline text-3xl text-primary mb-4">Menu Consulting &amp; Curation</h3>
+<p class="font-body text-slate-600 text-lg mb-8 max-w-lg leading-relaxed">
+                            Crafting culinary narratives that balance seasonal European heritage with modern dietary demands and high-margin profitability.
+                        </p>
+<div class="mt-auto">
+<ul class="space-y-3 font-label text-sm text-primary/70">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary-fixed rounded-full"></span> Ingredient Sourcing (DACH Region)</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary-fixed rounded-full"></span> Costing &amp; Waste Management</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary-fixed rounded-full"></span> Sensory Experience Design</li>
+</ul>
+</div>
+</div>
+<div class="absolute -bottom-10 -right-10 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[200px]" data-icon="menu_book">menu_book</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden bg-primary p-12 rounded-lg shadow-2xl">
+<div class="flex flex-col h-full text-white">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl mb-8" data-icon="settings_suggest">settings_suggest</span>
+<h3 class="font-headline text-3xl mb-4">Operational Excellence</h3>
+<p class="font-body text-blue-100/70 mb-8 leading-relaxed">
+                            Refining the engine room of your business through meticulous SOPs and staff training modules.
+                        </p>
+<div class="mt-auto">
+<a class="inline-flex items-center gap-2 font-label text-sm uppercase tracking-widest border-b border-tertiary-fixed pb-1" href="#">Learn More</a>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative overflow-hidden bg-surface-container-lowest p-12 rounded-lg ghost-border hover:shadow-xl transition-all duration-500">
+<div class="flex flex-col h-full">
+<span class="material-symbols-outlined text-primary text-4xl mb-8" data-icon="public">public</span>
+<h3 class="font-headline text-3xl text-primary mb-4">European Market Strategy</h3>
+<p class="font-body text-slate-600 text-lg mb-8 leading-relaxed">
+                            Localized intelligence for brands looking to expand into Germany, Austria, and Switzerland.
+                        </p>
+<div class="mt-auto">
+<a class="inline-flex items-center gap-2 font-label text-sm uppercase tracking-widest border-b border-primary pb-1" href="#">Case Studies</a>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="md:col-span-2 group relative overflow-hidden bg-secondary-container p-12 rounded-lg transition-all duration-500">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="flex-1">
+<span class="material-symbols-outlined text-primary text-4xl mb-8" data-icon="architecture">architecture</span>
+<h3 class="font-headline text-3xl text-primary mb-4">Venue Design &amp; Concepts</h3>
+<p class="font-body text-slate-700 text-lg leading-relaxed">
+                                Architectural flow meets aesthetic storytelling. We design spaces that facilitate seamless service and unforgettable atmospheres.
+                            </p>
+</div>
+<div class="w-full md:w-1/3 aspect-video bg-white/50 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/30 text-6xl" data-icon="floorplan">floor</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Gallery -->
+<section class="py-24 md:py-40 bg-surface" id="portfolio">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-sm font-bold text-primary tracking-[0.2em] uppercase block mb-4">Curated Projects</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary">The Portfolio</h2>
+</div>
+<div class="flex gap-4">
+<button class="p-4 rounded-full border border-outline hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="p-4 rounded-full border border-outline hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Portfolio Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-lg mb-6 relative">
+<img alt="Luxury Bistro Project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Modern upscale bistro with velvet seating and brass accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKaP5gs0Nif8OJVQ2gM43P0L10VcURmC-ZgYcubPDl5O4wnU_Xjv7PdlZoUeE809jiNEf7uk680mtT8JubNVybdMLwzCe0pJy1ly8-p7JB5Akd-Lg8yRURhHR8_hB5KzpjiKZX10_AWm82SLQgMS8lPD2-tpTZOQY20D1QidKGHljXSoZkEyYRQUBShYE2fBzw8XidnK3GQJTfjOKT9H_i_eg5jFc_S7Cume834cScxI1vXPdmTFD9kswEITHccOF71oIiP8pRnwE"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<p class="font-label text-xs text-slate-400 uppercase tracking-widest mb-2">Berlin, DE | 2022</p>
+<h4 class="font-headline text-2xl text-primary">Le Monochrome Bistro</h4>
+<p class="font-body text-slate-600 mt-2">Complete concept pivot and operational restructuring.</p>
+</div>
+<!-- Portfolio Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-lg mb-6 relative">
+<img alt="Historical Hotel Dining" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Classic European hotel dining room with crystal chandeliers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW7GHDhMR1TeCWc8yqdzn5oe-jMgDHlNSXlibJKzno5BzKhNw9OKHedmOky52kY76HjfvotdSS_rnrAoOqrP-ApvZfKrONspduTRrjo_NxLMeBo0jfWpWREvm_o-KkrGOXfWIbZEm_ScERuxPrE24WYzssJWol4impgH601RFGmvCSckZ025Ovrbb_VuzL6zRozby1wONi7AOW0wy6fN48R-zZHrU-m5c543rVTafbQzAr1LZBLUg_OVuGd5_bXPyAOVgY6T0tNlI"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<p class="font-label text-xs text-slate-400 uppercase tracking-widest mb-2">Vienna, AT | 2021</p>
+<h4 class="font-headline text-2xl text-primary">Hotel Sacher Annex</h4>
+<p class="font-body text-slate-600 mt-2">Menu engineering for heritage brand expansion.</p>
+</div>
+<!-- Portfolio Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-lg mb-6 relative">
+<img alt="Modern Bakery Concept" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist artisanal bakery interior in Munich" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByeTKD8j7HfHkyShAvzpTWXSfAtUCVTUnkq069df6ypHU3kd4rZSBN_ojHk5hBu0Bn3b6WDRK8ND7Rwn5p2yR-FJOsWs3n1IDypyl2FkX_crfBslY_AGk_y-nzwP475cDHeJnUsHSFP92MM2QFHMkCLqNYFCk7POShQntEpTqJJoXjrvIPQJWO3PMj4nd9s66PxENYvMwFtIml8dxxvhNZvZs5TAgO-CsU7hYESbCeo3fZ7xhas-8M8QylNYtMmfQ0CZTHk-5Kzys"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<p class="font-label text-xs text-slate-400 uppercase tracking-widest mb-2">Munich, DE | 2023</p>
+<h4 class="font-headline text-2xl text-primary">Korn &amp; Kraft Artisans</h4>
+<p class="font-body text-slate-600 mt-2">Scale-to-market strategy for premium chain.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Quote -->
+<section class="py-32 bg-surface-container-highest">
+<div class="max-w-screen-xl mx-auto px-6 text-center">
+<h2 class="font-headline text-3xl md:text-5xl text-primary leading-tight max-w-4xl mx-auto">
+                "Excellence is not a singular act, but a series of deliberate choices repeated daily until they become culture."
+            </h2>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 md:py-40" id="contact">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-20">
+<div class="lg:col-span-5">
+<span class="font-label text-sm font-bold text-primary tracking-[0.2em] uppercase block mb-6">Inquiries</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary mb-10">Start the Dialogue</h2>
+<p class="font-body text-slate-600 text-lg mb-12 leading-relaxed">
+                    Available for selective consulting engagements, keynote speaking, and strategic advisory roles across Europe.
+                </p>
+<div class="space-y-10">
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 bg-primary/5 flex items-center justify-center rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-label text-xs text-slate-400 uppercase tracking-widest mb-1">Email</p>
+<p class="font-headline text-xl text-primary">advisor@continental-archivist.com</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 bg-primary/5 flex items-center justify-center rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-label text-xs text-slate-400 uppercase tracking-widest mb-1">Office</p>
+<p class="font-headline text-xl text-primary">Kurfürstendamm 213, 10719 Berlin</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-container-low p-8 md:p-12 rounded-lg">
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-slate-500 mb-2 block">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary px-0 py-3 transition-colors" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-slate-500 mb-2 block">Organization</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary px-0 py-3 transition-colors" placeholder="Hotel Group / Restaurant" type="text"/>
+</div>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-slate-500 mb-2 block">Nature of Inquiry</label>
+<select class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary px-0 py-3 transition-colors">
+<option>Menu Consulting</option>
+<option>Operational Audit</option>
+<option>New Venue Launch</option>
+<option>Expansion Strategy</option>
+<option>Other</option>
+</select>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-slate-500 mb-2 block">Message</label>
+<textarea class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary px-0 py-3 transition-colors" placeholder="How can we assist your vision?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 text-lg font-bold rounded-lg hover:bg-primary-container transition-all shadow-lg active:scale-[0.98]" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200/15">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-screen-2xl mx-auto">
+<div class="md:col-span-2">
+<div class="font-headline text-xl font-semibold text-primary mb-6">The Continental Archivist</div>
+<p class="font-body text-slate-500 max-w-xs leading-relaxed">
+                    Preserving the heritage of European gastronomy while engineering the future of hospitality.
+                </p>
+</div>
+<div>
+<h5 class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-6">Legal</h5>
+<ul class="space-y-4">
+<li><a class="font-body text-sm text-slate-500 hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body text-sm text-slate-500 hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-body text-sm text-slate-500 hover:text-primary transition-colors" href="#">Certification</a></li>
+<li><a class="font-body text-sm text-slate-500 hover:text-primary transition-colors" href="#">Press Kit</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-6">Network</h5>
+<ul class="space-y-4 text-slate-500 font-body text-sm">
+<li>LinkedIn</li>
+<li>Instagram</li>
+<li>Archivist Insights (Newsletter)</li>
+</ul>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-slate-100 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body text-xs text-slate-400">© 2024 The Continental Archivist. 35 Years of F&amp;B Mastery.</p>
+<div class="flex gap-8">
+<span class="font-label text-[10px] uppercase tracking-tighter text-slate-300">Handcrafted Excellence</span>
+</div>
+</div>
+</footer>
+</body></html>
